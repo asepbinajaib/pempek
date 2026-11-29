@@ -1,0 +1,27 @@
+APP_NAME="Pempek MADE"
+APP_ENV=production
+APP_KEY=base64:CQz6VDKcJFL7gWEmGgu4DEShz6z+oKDZLvt/cFk7gK4=
+APP_DEBUG=false
+APP_URL=https://domainkamu.com
+
+APP_LOCALE=id
+APP_FALLBACK_LOCALE=en
+APP_FAKER_LOCALE=id_ID
+
+LOG_CHANNEL=stack
+LOG_LEVEL=error
+
+# ===== Database: isi sesuai data dari cPanel > MySQL Databases =====
+DB_CONNECTION=mysql
+DB_HOST=localhost
+DB_PORT=3306
+DB_DATABASE=namauser_pempek
+DB_USERNAME=namauser_pempek
+DB_PASSWORD=password-database-disini
+
+SESSION_DRIVER=file
+SESSION_LIFETIME=120
+
+FILESYSTEM_DISK=local
+
+MAIL_MAILER=log
